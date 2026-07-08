@@ -2,6 +2,9 @@
 
 Welcome to the official repository of **Rajasthan Live**, a digital e-paper publication platform designed to serve the daily digital edition in a clean, neat, and responsive scrollable layout.
 
+**Live Website:** [https://rajasthanlive.info](https://rajasthanlive.info)
+
+
 ## Features
 - **Direct Single-Scroll Viewer**: Simply select a publication date and scroll down to read the entire newspaper in high resolution.
 - **Dynamic Date Selection**: Horizontal timeline of available news editions.
